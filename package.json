@@ -20,6 +20,7 @@
     "dist/",
     "package.json",
     "README.md",
+    "README.zh-CN.md",
     "LICENSE"
   ],
   "keywords": ["sheetex", "mcp", "excel", "export"],
