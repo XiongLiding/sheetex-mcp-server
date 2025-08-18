@@ -30,24 +30,9 @@ Saves a table generated in the conversation as an `.xlsx` file.
 
 ## 🚀 Usage
 
-### 1. Run with npx
+Integrate via Configuration File
 
-```bash
-EXPORT_DIRS=/path/to/dir#alias_name;/path/to/document npx sheetex-mcp-server
-```
-
-### 2. Install via Smithery CLI
-
-```bash
-npx -y @smithery/cli install sheetex-mcp-server \
-  --client claude \
-  --config '{"env": {"EXPORT_DIRS": "/path/to/dir#alias_name;/path/to/document"}}'
-```
-
-### 3. Integrate via Configuration File
-
-
-Windows:
+### Windows:
 ```json
 {
   "mcpServers": {
@@ -62,7 +47,7 @@ Windows:
 }
 ```
 
-Linux/MacOS：
+### Linux/MacOS：
 ```json
 {
   "mcpServers": {

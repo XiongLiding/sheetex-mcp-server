@@ -28,23 +28,9 @@
 
 ## 🚀 使用方法
 
-### 1. 使用 npx 运行
+通过配置文件集成
 
-```bash
-EXPORT_DIRS=/path/to/dir#alias_name;/path/to/document npx sheetex-mcp-server
-```
-
-### 2. 使用 Smithery CLI 安装
-
-```bash
-npx -y @smithery/cli install sheetex-mcp-server \
-  --client claude \
-  --config '{"env": {"EXPORT_DIRS": "/path/to/dir#alias_name;/path/to/document"}}'
-```
-
-### 3. 通过配置文件集成
-
-Windows 平台
+### Windows 平台
 ```json
 {
   "mcpServers": {
@@ -59,7 +45,7 @@ Windows 平台
 }
 ```
 
-Linux/MacOS：
+### Linux/MacOS：
 ```json
 {
   "mcpServers": {
