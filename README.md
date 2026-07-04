@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/xiongliding-sheetex-mcp-server-badge.png)](https://mseep.ai/app/xiongliding-sheetex-mcp-server)
+
 # sheetex-mcp-server
 
 English | [简体中文](./README.zh-CN.md)
